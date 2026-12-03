@@ -150,8 +150,22 @@ dotnet test --no-build
 The tests run against `StubHttpServer` (`tests/.../Support`) with reply bodies copied verbatim from the VirtFusion API
 documentation (`tests/.../Samples`). See [rules/](rules/README.md).
 
+## Marketplace listing
+
+The cover and three screenshots are in `screenshots/` (1600 by 1000, WebP) and ship in the package; their editable SVG
+sources are in `design/`. They are mockups of this plugin's own Hostpanel screens (the plugin settings and the virtual
+server list with its power actions). Only generic example data is shown.
+
 ## Brand assets
 
-`src/.../assets/icon.png` is a neutral placeholder. Before the first release replace it with VirtFusion's official square
-icon (with permission to use it), and add the cover and at least one more screenshot as 1600 by 1000 WebP files in
-`screenshots/` with their SVG sources in `design/`; the listing tests and the package step of the workflows require them.
+The VirtFusion name and logo belong to their owner and are used here only to identify the service this plugin connects
+to; they are not licensed under this repository's license. The logo and the square app icon are the files the vendor
+serves from its own website https://virtfusion.com/, taken unaltered:
+
+- https://virtfusion.com/build/assets/logo-DRSpXP06.svg (the site header logo, shown unaltered in the pictures)
+- https://virtfusion.com/images/apple-touch-icon.png (the 180 by 180 app icon, kept unaltered as
+  `src/Innovayse.Hostpanel.Plugins.VirtFusion/assets/icon.png`)
+
+The design sources in `design/` embed the logo's `<svg>` element with its path data and colors character for character;
+only the position and size attributes of its root are set. The cover and the screenshots are rendered from them at 1600
+by 1000. `BrandAssetsTests` pins the path data and the colors, the bytes of the icon, and the WebP of every design.
