@@ -42,6 +42,8 @@ creates the plugin and the plugin has to compose itself. `Architecture/LayerDepe
 ## What a plugin may and may not do
 
 - **Never carry the host's assemblies.** The SDK is referenced with `ExcludeAssets="runtime"`: the host already loads it.
+  The package holds exactly the plugin assembly, `plugin.json`, `CHANGELOG.md`, `assets/icon.png` (the icon the manifest
+  names) and the `screenshots/` images before signing.
 - **Reach the Control Server only through `IPanelTransport`**, on the per-server client (`CreateClient(server)`). The
   plugin never creates its own `HttpClient` and never touches certificate validation: it stays on, and only the
   operator's per-server "accept a self signed certificate" setting in the host can relax it, for that one server.
