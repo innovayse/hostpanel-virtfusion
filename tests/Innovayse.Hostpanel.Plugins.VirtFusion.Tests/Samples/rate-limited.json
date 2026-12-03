@@ -1,0 +1,6 @@
+{
+    "errors": [
+        "Too many authentication attempts. Try again later."
+    ],
+    "retry_after_seconds": 42
+}

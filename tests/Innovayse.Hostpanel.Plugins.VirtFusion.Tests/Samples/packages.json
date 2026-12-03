@@ -1,0 +1,91 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "Test",
+            "description": null,
+            "enabled": true,
+            "memory": 1024,
+            "primaryStorage": 10,
+            "traffic": 200,
+            "trafficPolicy": {
+                "trafficCountDirection": 0,
+                "trafficLimitAction": null,
+                "trafficLimitThrottleIn": null,
+                "trafficLimitThrottleOut": null,
+                "trafficLimitNotification1": null,
+                "trafficLimitNotification2": null
+            },
+            "cpuCores": 1,
+            "primaryNetworkSpeedIn": 0,
+            "primaryNetworkSpeedOut": 0,
+            "primaryDiskType": "inherit",
+            "backupPlanId": 0,
+            "primaryStorageReadBytesSec": null,
+            "primaryStorageWriteBytesSec": null,
+            "primaryStorageReadIopsSec": null,
+            "primaryStorageWriteIopsSec": null,
+            "primaryStorageProfile": 1,
+            "primaryNetworkProfile": 0,
+            "created": "2024-03-12T22:41:31.000000Z"
+        },
+        {
+            "id": 2,
+            "name": "Test Only",
+            "description": null,
+            "enabled": true,
+            "memory": 1024,
+            "primaryStorage": 10,
+            "traffic": 200,
+            "trafficPolicy": {
+                "trafficCountDirection": 0,
+                "trafficLimitAction": null,
+                "trafficLimitThrottleIn": null,
+                "trafficLimitThrottleOut": null,
+                "trafficLimitNotification1": null,
+                "trafficLimitNotification2": null
+            },
+            "cpuCores": 1,
+            "primaryNetworkSpeedIn": 0,
+            "primaryNetworkSpeedOut": 0,
+            "primaryDiskType": "inherit",
+            "backupPlanId": 0,
+            "primaryStorageReadBytesSec": null,
+            "primaryStorageWriteBytesSec": null,
+            "primaryStorageReadIopsSec": null,
+            "primaryStorageWriteIopsSec": null,
+            "primaryStorageProfile": 0,
+            "primaryNetworkProfile": 0,
+            "created": "2024-06-28T12:36:16.000000Z"
+        },
+        {
+            "id": 3,
+            "name": "BASIC",
+            "description": null,
+            "enabled": true,
+            "memory": 1024,
+            "primaryStorage": 10,
+            "traffic": 20000,
+            "trafficPolicy": {
+                "trafficCountDirection": 0,
+                "trafficLimitAction": null,
+                "trafficLimitThrottleIn": null,
+                "trafficLimitThrottleOut": null,
+                "trafficLimitNotification1": null,
+                "trafficLimitNotification2": null
+            },
+            "cpuCores": 2,
+            "primaryNetworkSpeedIn": 0,
+            "primaryNetworkSpeedOut": 0,
+            "primaryDiskType": "inherit",
+            "backupPlanId": 0,
+            "primaryStorageReadBytesSec": null,
+            "primaryStorageWriteBytesSec": null,
+            "primaryStorageReadIopsSec": null,
+            "primaryStorageWriteIopsSec": null,
+            "primaryStorageProfile": 1,
+            "primaryNetworkProfile": 0,
+            "created": "2024-10-12T15:54:54.000000Z"
+        }
+    ]
+}

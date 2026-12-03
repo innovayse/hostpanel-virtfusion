@@ -1,0 +1,19 @@
+{
+    "data": {
+        "id": 2,
+        "admin": false,
+        "extRelationId": 1,
+        "selfService": 3,
+        "selfServiceHourlyGroupProfiles": [],
+        "selfServiceResourceGroupProfiles": [],
+        "selfServiceHourlyResourcePack": null,
+        "name": "Jon Doe",
+        "email": "jon@doe.com",
+        "timezone": "Europe/London",
+        "suspended": false,
+        "twoFactorAuth": false,
+        "created": "2025-01-20T12:41:28.000000Z",
+        "updated": "2025-01-20T12:41:28.000000Z",
+        "password": "0hPZSAmj8Tgq1noGoenxpxlC9xf1tc"
+    }
+}

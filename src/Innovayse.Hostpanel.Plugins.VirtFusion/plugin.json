@@ -1,0 +1,51 @@
+{
+  "manifestVersion": 2,
+  "id": "virtfusion",
+  "name": "VirtFusion",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "KVM virtual servers on a VirtFusion Control Server: create from a package and a template, start, graceful shutdown, power off, restart, suspend, unsuspend, delete, change the package, reset the root password, open a client-area console login, usage with traffic, package, template and hypervisor group catalogues, and server listing.",
+  "type": "Provisioning",
+  "category": "Hosting / Provisioning",
+  "color": "#1f6feb",
+  "tags": ["hosting", "provisioning", "virtual-server", "kvm", "virtfusion"],
+  "icon": "assets/icon.png",
+  "entryPoint": "Innovayse.Hostpanel.Plugins.VirtFusion.Application.VirtFusionProvisioningProvider",
+  "sdkVersion": "1.0",
+  "sdkPackageVersion": "3.19.0",
+  "license": "Proprietary",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-virtfusion#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-virtfusion/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Provisioning",
+  "capabilities": [
+    "virtualServer",
+    "virtualServerList",
+    "virtualServerLocations",
+    "virtualServerConsole",
+    "virtualServerPowerOff"
+  ],
+  "serverModules": [
+    "virtfusion"
+  ],
+  "settings": [
+    {
+      "key": "hypervisorGroup",
+      "label": "Default hypervisor group",
+      "type": "text",
+      "required": false,
+      "description": "The id of the VirtFusion hypervisor group new servers are created in when the product chooses no location. Leave empty to use the group the Control Server marks as its default.",
+      "placeholder": "1"
+    },
+    {
+      "key": "ipv4Addresses",
+      "label": "IPv4 addresses per server",
+      "type": "number",
+      "required": false,
+      "description": "How many IPv4 addresses a new server gets, from 0 to 16. Leave empty for 1.",
+      "placeholder": "1"
+    }
+  ]
+}

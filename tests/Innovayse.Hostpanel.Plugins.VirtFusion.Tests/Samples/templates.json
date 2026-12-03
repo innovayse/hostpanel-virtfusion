@@ -1,0 +1,53 @@
+{
+    "current_page": 1,
+    "data": [
+        {
+            "id": 12,
+            "uuid": "3d5f0a1e-8f44-4c0b-9d8e-5a1b2c3d4e5f",
+            "name": "AlmaLinux 9",
+            "description": "AlmaLinux 9 cloud image",
+            "type": "linux",
+            "arch": 1,
+            "distro": "AlmaLinux",
+            "version": "9",
+            "variant": null,
+            "group": {
+                "id": 1,
+                "name": "Linux"
+            },
+            "order": 3,
+            "collections": [
+                {
+                    "id": 7,
+                    "name": "Standard"
+                }
+            ],
+            "enabled": true,
+            "official": true,
+            "deployType": 1,
+            "cloudInit": true,
+            "uefi": true,
+            "vnc": true,
+            "minMemory": 1024,
+            "minDisk": 10,
+            "minCpu": 1,
+            "eol": false,
+            "eolDate": "2032-05-31",
+            "fileVersion": 1.25,
+            "fileDate": "2026-01-14T00:00:00+00:00",
+            "created": "2024-03-12T22:40:00+00:00",
+            "updated": "2026-01-15T08:10:00+00:00"
+        }
+    ],
+    "first_page_url": "https://cp.example.com/api/v1/media/templates?page=1",
+    "from": 1,
+    "last_page": 1,
+    "last_page_url": "https://cp.example.com/api/v1/media/templates?page=1",
+    "links": [],
+    "next_page_url": null,
+    "path": "https://cp.example.com/api/v1/media/templates",
+    "per_page": 20,
+    "prev_page_url": null,
+    "to": 1,
+    "total": 1
+}

@@ -1,0 +1,11 @@
+{
+    "info": [
+        "CPU cores not updated. It matches the current value",
+        "primary disk not updated. It either matches or is lower than the current value",
+        "traffic not updated. It matches the current value",
+        "primary network speed inbound not updated. It matches the current value",
+        "primary network speed outbound not updated. It matches the current value",
+        "write IOPS not updated. It matches the current value",
+        "write bytes/sec not updated. It matches the current value"
+    ]
+}
